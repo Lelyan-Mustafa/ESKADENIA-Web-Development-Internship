@@ -1,52 +1,86 @@
+# 💻 Eskadenia Web Development Internship
 
-# Web Development Internship – Eskadenia Software
+<p align="center">
 
-## Overview
-This repository documents my experience during my Web Development Internship at Eskadenia Software, where I gained practical exposure to web application development and software development practices.
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp)
 
-The internship provided hands-on experience in backend development, RESTful APIs, database integration, and foundational frontend development.
+![ASP.NET](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=.net)
 
-## Internship Details
-- **Company:** Eskadenia Software
-- **Position:** Web Development Intern
-- **Duration:** July 2026 – October 2026
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver)
 
-## Technologies & Skills
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
 
-### Frontend
-- HTML
-- CSS
-- Basic understanding of frontend development
+</p>
 
-### Backend
-- C#
+---
+
+## 📖 About
+
+This repository documents my Web Development Internship at Eskadenia Software.
+
+Due to company confidentiality, the internship source code cannot be shared publicly.
+
+Instead, this repository summarizes the technologies, concepts, and practical experience I gained throughout the internship.
+
+---
+
+## 🧠 What I Learned
+
+### Backend Development
+
 - ASP.NET Core Web API
 - RESTful APIs
+- CRUD Operations
 - Entity Framework Core
-- LINQ
-
-### Databases
 - SQL Server
-- Database Management
+- LINQ
+- Dependency Injection
+- JWT Authentication
 
-### Tools
+### Testing
+
+- API Testing
 - Postman
-- Git
 
-## Practical Experience
-- Gained hands-on experience in backend development using ASP.NET Core Web API and C#.
-- Developed and worked with RESTful APIs.
-- Implemented CRUD operations and backend features.
-- Worked with Entity Framework Core, SQL Server, and LINQ.
-- Learned and applied concepts such as JWT Authentication and Dependency Injection.
-- Tested and validated API functionality using Postman.
-- Gained foundational knowledge of frontend development using HTML and CSS.
+### Frontend
 
-## Key Learnings
-- Web application development fundamentals
-- Backend development and API implementation
-- Database integration
-- API testing
-- Software development workflows
-- Collaboration and problem-solving
+- HTML
+- CSS
+- JavaScript Fundamentals
 
+### Software Engineering
+
+- SDLC
+- Team Collaboration
+- Backend Development Workflow
+- API Design
+- Database Design
+
+---
+
+## 🛠 Technologies
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,git,github,html,css,js"/>
+
+</p>
+
+---
+
+## 📌 Note
+
+The source code developed during the internship belongs to Eskadenia Software and is not publicly available.
+
+This repository serves as a professional documentation of the knowledge and practical experience gained during the internship.
+
+---
+
+## 👩‍💻 Author
+
+Lelyan Mustafa
+
+Software Engineer
+
+LinkedIn:
+https://www.linkedin.com/in/lelyan-mustafa-26b248366 
